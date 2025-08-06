@@ -1,7 +1,8 @@
 export default function Footer () {
     return (
         <>
-        <footer>Activity 1 : Juciper </footer>
+        <footer>COPYRIGHT by: JUCIPER Activity 1 APPPDEV </footer>
         </>
     )
+
 }
